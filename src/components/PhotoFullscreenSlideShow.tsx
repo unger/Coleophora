@@ -139,7 +139,7 @@ const Overlay = styled.div`
     width: 100%;
     height: 100%;
 
-    background-color: rgba(0 0 0 / 80%);
+    background-color: rgb(0 0 0 / 80%);
 `;
 
 const StyledPhotoItem = styled(PhotoItem)({
@@ -169,6 +169,7 @@ const Button = styled.div<{ disabled?: boolean }>`
     width: 2rem;
     height: 2rem;
     margin-bottom: 10px;
+    border: 1px solid white;
 
     font-family: monospace;
     font-size: 1.4rem;
@@ -177,7 +178,6 @@ const Button = styled.div<{ disabled?: boolean }>`
 
     opacity: ${(props) => (props.disabled ? "0" : "1")};
     background-color: black;
-    border: 1px solid white;
 `;
 
 const CloseButton = styled(Button)`

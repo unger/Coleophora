@@ -78,6 +78,7 @@ p {
     width: 100%;
     max-width: 100%;
     height: auto;
+    border: 1px solid black;
 
     font-size: 1.5em;
     font-weight: 400;
@@ -86,7 +87,6 @@ p {
     vertical-align: middle;
 
     background-color: #fff;
-    border: 1px solid black;
 }
 
 .text-center {
@@ -129,10 +129,10 @@ p {
     align-items: center;
 
     width: 100%;
-
-    background-color: #f8f8f8;
     border-color: #e7e7e7;
     border-width: 0 0 1px;
+
+    background-color: #f8f8f8;
 }
 
 .navbar > * {

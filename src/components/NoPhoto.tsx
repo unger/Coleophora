@@ -20,6 +20,7 @@ const Placeholder = styled.div`
     width: 100%;
     max-width: 100rem;
     height: auto;
+    border: 1px solid black;
 
     font-size: 1.5em;
     font-weight: 400;
@@ -28,7 +29,6 @@ const Placeholder = styled.div`
     vertical-align: middle;
 
     background-color: #fff;
-    border: 1px solid black;
 
     &::after {
         content: "Ingen bild";
