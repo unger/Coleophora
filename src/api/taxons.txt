@@ -120,6 +120,19 @@
         "slug": "coleophora_milvipennis"
     },
     {
+        "artId": 2872,
+        "dyntaxaId": 6331591,
+        "group": ["C", "Blad"],
+        "name": "Ljuskantad hasselsäckmal",
+        "latin": "Coleophora avellanae",
+        "auctor": "Tabell & Huemer, 2024",
+        "wingSpanMin": 0,
+        "wingSpanMax": 0,
+        "hasImage": false,
+        "slugSv": "ljuskantad_hasselsäckmal",
+        "slug": "coleophora_avellanae"
+    },
+    {
         "artId": 696,
         "dyntaxaId": 214432,
         "group": ["C", "Blad"],
@@ -1350,7 +1363,7 @@
     {
         "artId": 771,
         "dyntaxaId": 214508,
-        "group": ["D", "C", "Rör"],
+        "group": ["D", "Rör"],
         "name": "Tvillingtågsäckmal",
         "latin": "Coleophora alticolella",
         "auctor": "Zeller, 1849",
@@ -1376,7 +1389,7 @@
     {
         "artId": 773,
         "dyntaxaId": 250426,
-        "group": ["C", "D", "Frö", "Rör"],
+        "group": ["D", "Frö", "Rör"],
         "name": "Parkfrylesäckmal",
         "latin": "Coleophora sylvaticella",
         "auctor": "Wood, 1892",
@@ -1469,7 +1482,7 @@
     {
         "artId": 779,
         "dyntaxaId": 214515,
-        "group": ["D", "C", "Rör"],
+        "group": ["D", "Rör"],
         "name": "Gulgrå mållsäckmal",
         "latin": "Coleophora saxicolella",
         "auctor": "(Duponchel, 1843)",

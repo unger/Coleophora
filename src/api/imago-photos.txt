@@ -1051,6 +1051,48 @@
     },
     {
         "group": [
+            "C"
+        ],
+        "name": "Ljuskantad björksäckmal",
+        "latin": "Coleophora milvipennis",
+        "slug": "coleophora_milvipennis",
+        "image": "/img/coleophora_milvipennis-§1-26-6629.jpg",
+        "date": "2026-06-24",
+        "site": "Björkö, Boh",
+        "stage": "imago",
+        "wingspan": 0,
+        "unsure": false,
+        "specimen": 1,
+        "gender": "female",
+        "detYear": 2026,
+        "detBy": "Magnus Unger",
+        "detMethod": "foto",
+        "photographer": "Magnus Unger",
+        "bildId": "26-6629"
+    },
+    {
+        "group": [
+            "C"
+        ],
+        "name": "Ljuskantad hasselsäckmal",
+        "latin": "Coleophora avellanae",
+        "slug": "coleophora_avellanae",
+        "image": "/img/coleophora_avellanae-§1-26-7410.jpg",
+        "date": "2026-06-27",
+        "site": "Ridderholms NR, Upl",
+        "stage": "imago",
+        "wingspan": 0,
+        "unsure": false,
+        "specimen": 1,
+        "gender": "",
+        "detYear": 2026,
+        "detBy": "Magnus Unger",
+        "detMethod": "foto",
+        "photographer": "Magnus Unger",
+        "bildId": "26-7410"
+    },
+    {
+        "group": [
             "D"
         ],
         "name": "Större mållesäckmal",
@@ -1071,8 +1113,7 @@
     },
     {
         "group": [
-            "D",
-            "C"
+            "D"
         ],
         "name": "Gulgrå mållsäckmal",
         "latin": "Coleophora saxicolella",
@@ -1222,8 +1263,7 @@
     },    
     {
         "group": [
-            "D",
-            "C"
+            "D"
         ],
         "name": "Tvillingtågsäckmal",
         "latin": "Coleophora alticolella",
@@ -1245,8 +1285,7 @@
     },
     {
         "group": [
-            "D",
-            "C"
+            "D"
         ],
         "name": "Tvillingtågsäckmal",
         "latin": "Coleophora alticolella",
@@ -1266,8 +1305,7 @@
     },
     {
         "group": [
-            "D",
-            "C"
+            "D"
         ],
         "name": "Tvillingtågsäckmal",
         "latin": "Coleophora alticolella",
@@ -1287,8 +1325,7 @@
     },
     {
         "group": [
-            "D",
-            "C"
+            "D"
         ],
         "name": "Tvillingtågsäckmal",
         "latin": "Coleophora alticolella",
@@ -3353,7 +3390,26 @@
     },
     {
         "group": [
-            "C",
+            "C"
+        ],
+        "name": "Vitkantad rönnsäckmal",
+        "latin": "Coleophora trigeminella",
+        "slug": "coleophora_trigeminella",
+        "image": "/img/coleophora_trigeminella-§1-25-8645.jpg",
+        "date": "2025-07-15",
+        "site": "Havdhem, Gtl",
+        "stage": "imago",
+        "wingspan": 0,
+        "unsure": false,
+        "specimen": 1,
+        "detYear": 2025,
+        "detBy": "Freddy Persson",
+        "detMethod": "barcode",
+        "photographer": "Magnus Unger",
+        "bildId": "25-8645"
+    },
+    {
+        "group": [
             "D"
         ],
         "name": "Parkfrylesäckmal",
@@ -3375,7 +3431,6 @@
     },
     {
         "group": [
-            "C",
             "D"
         ],
         "name": "Parkfrylesäckmal",
