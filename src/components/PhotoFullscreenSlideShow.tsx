@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import styled from "@emotion/styled";
 import { TransformWrapper, TransformComponent, ReactZoomPanPinchRef } from "react-zoom-pan-pinch";
@@ -25,6 +25,18 @@ export default function PhotoList({ data, selectedIndex, setSelectedIndex }: Pro
         };
     }, [selectedIndex]);
 
+    const nextPhoto = useCallback(() => {
+        setSelectedIndex((index) => (index + 1 < data.length ? index + 1 : index));
+    }, [data.length, setSelectedIndex]);
+
+    const prevPhoto = useCallback(() => {
+        setSelectedIndex((index) => (index - 1 >= 0 ? index - 1 : index));
+    }, [setSelectedIndex]);
+
+    const closePhoto = useCallback(() => {
+        setSelectedIndex(-1);
+    }, [setSelectedIndex]);
+
     useEffect(() => {
         function handleKeyDown(e: KeyboardEvent) {
             if (e.key === "ArrowRight") {
@@ -48,23 +60,7 @@ export default function PhotoList({ data, selectedIndex, setSelectedIndex }: Pro
         return () => {
             window.removeEventListener("keydown", handleKeyDown);
         };
-    }, [data, selectedIndex, closePhoto, prevPhoto, nextPhoto]);
-
-    function nextPhoto() {
-        if (selectedIndex + 1 < data.length) {
-            setSelectedIndex(selectedIndex + 1);
-        }
-    }
-
-    function prevPhoto() {
-        if (selectedIndex - 1 >= 0) {
-            setSelectedIndex(selectedIndex - 1);
-        }
-    }
-
-    function closePhoto() {
-        setSelectedIndex(-1);
-    }
+    }, [closePhoto, prevPhoto, nextPhoto]);
 
     function hasPreviousPhoto() {
         return selectedIndex - 1 >= 0;
@@ -98,7 +94,12 @@ export default function PhotoList({ data, selectedIndex, setSelectedIndex }: Pro
                     </Controls>
                     <TransformWrapper ref={transformComponentRef}>
                         <TransformComponent wrapperStyle={{ width: "100%", height: "100%" }} contentStyle={{ width: "100%", height: "100%" }}>
-                            <StyledPhotoItem fit src={data[selectedIndex].image} onLoad={firstLoad}></StyledPhotoItem>
+                            <StyledPhotoItem
+                                fit
+                                src={data[selectedIndex].image}
+                                alt={`${data[selectedIndex].latin} - ${data[selectedIndex].name}`}
+                                onLoad={firstLoad}
+                            ></StyledPhotoItem>
                         </TransformComponent>
                     </TransformWrapper>
                     <StyledPhotoDescription>

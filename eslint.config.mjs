@@ -16,7 +16,7 @@ const compat = new FlatCompat({
     allConfig: js.configs.all
 });
 
-export default defineConfig([globalIgnores(["**/public", "**/dist", "**/.eslintrc.cjs"]), {
+export default defineConfig([globalIgnores(["**/public", "**/dist", "**/.eslintrc.cjs", "eslint.config.mjs"]), {
     extends: fixupConfigRules(compat.extends(
         "eslint:recommended",
         "plugin:react/recommended",

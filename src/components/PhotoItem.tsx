@@ -9,10 +9,17 @@ interface Props {
     onClick?: ReactEventHandler<HTMLImageElement>;
     /** Fill the parent and scale the image to fit both width and height */
     fit?: boolean;
+    alt?: string;
 }
 
-function PhotoItem({ src, onLoad, onClick, fit }: Props) {
-    return src ? <img {...stylex.props(styles.root, fit && styles.fit)} src={import.meta.env.BASE_URL + src.substring(1)} onLoad={onLoad} onClick={onClick} /> : <NoPhoto />;
+function PhotoItem({ src, onLoad, onClick, fit, alt = "" }: Props) {
+    // Keyboard navigation is handled globally by the fullscreen slideshow (arrow keys / Escape)
+    return src ? (
+        // eslint-disable-next-line jsx-a11y/click-events-have-key-events, jsx-a11y/no-noninteractive-element-interactions
+        <img alt={alt} {...stylex.props(styles.root, fit && styles.fit)} src={import.meta.env.BASE_URL + src.substring(1)} onLoad={onLoad} onClick={onClick} />
+    ) : (
+        <NoPhoto />
+    );
     //return src ? <Image src={import.meta.env.BASE_URL + src.substring(1)} onLoad={onLoad} onClick={onClick} /> : <NoPhoto />;
 }
 

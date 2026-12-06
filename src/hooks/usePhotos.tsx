@@ -23,24 +23,18 @@ function usePhotos(stage: Stage, groupId?: GroupId, slug?: string, unsure?: bool
         return data;
     }
 
-    switch (stage) {
-        case "imago":
-            return useQuery({
-                queryKey: ["imago-photos"],
-                queryFn: getImagoPhotos,
-                staleTime: Infinity,
-                select: selectItems,
-            });
-        case "case":
-            return useQuery({
-                queryKey: ["case-photos"],
-                queryFn: getCasePhotos,
-                staleTime: Infinity,
-                select: selectItems,
-            });
-        case "egg":
-            throw new Error("Stage egg not implemented");
+    if (stage === "egg") {
+        throw new Error("Stage egg not implemented");
     }
+
+    const isImago = stage === "imago";
+
+    return useQuery({
+        queryKey: [isImago ? "imago-photos" : "case-photos"],
+        queryFn: isImago ? getImagoPhotos : getCasePhotos,
+        staleTime: Infinity,
+        select: selectItems,
+    });
 }
 
 export default usePhotos;

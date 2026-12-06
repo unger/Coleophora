@@ -12,24 +12,28 @@ interface Props {
     headline: string;
 }
 
-interface QueryResult {
-    isPending: boolean;
-    error?: Error | null;
-    data: TaxonPhoto[] | undefined;
-    isFetching: boolean;
+function PhotoList({ slug, stage, inData }: Props) {
+    if (inData !== undefined) {
+        return <PhotoListContent data={inData} isFetching={false} />;
+    }
+
+    return <PhotoListQuery slug={slug} stage={stage} />;
 }
 
-function PhotoList({ slug, stage, inData }: Props) {
-    const [openIndex, setOpenIndex] = useState<number>(-1);
-
-    const { isPending, error, data, isFetching }: QueryResult =
-        inData !== undefined ? { isPending: false, error: undefined, data: inData, isFetching: false } : usePhotos(stage, undefined, slug, false);
+function PhotoListQuery({ slug, stage }: Pick<Props, "slug" | "stage">) {
+    const { isPending, error, data, isFetching } = usePhotos(stage, undefined, slug, false);
 
     if (isPending) return "Loading...";
 
     if (error) return "An error has occurred: " + error.message;
 
     if (data === undefined) return "no data";
+
+    return <PhotoListContent data={data} isFetching={isFetching} />;
+}
+
+function PhotoListContent({ data, isFetching }: { data: TaxonPhoto[]; isFetching: boolean }) {
+    const [openIndex, setOpenIndex] = useState<number>(-1);
 
     return (
         <>
@@ -47,6 +51,7 @@ function PhotoList({ slug, stage, inData }: Props) {
                             <div key={item.bildId}>
                                 <PhotoItem
                                     src={item.image}
+                                    alt={`${item.latin} - ${item.name}`}
                                     onClick={() => {
                                         setOpenIndex(index);
                                     }}
