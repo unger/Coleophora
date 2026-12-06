@@ -97,8 +97,8 @@ export default function PhotoList({ data, selectedIndex, setSelectedIndex }: Pro
                         ></CloseButton>
                     </Controls>
                     <TransformWrapper ref={transformComponentRef}>
-                        <TransformComponent wrapperStyle={{ width: "100%", height: "100%" }}>
-                            <StyledPhotoItem src={data[selectedIndex].image} onLoad={firstLoad}></StyledPhotoItem>
+                        <TransformComponent wrapperStyle={{ width: "100%", height: "100%" }} contentStyle={{ width: "100%", height: "100%" }}>
+                            <StyledPhotoItem fit src={data[selectedIndex].image} onLoad={firstLoad}></StyledPhotoItem>
                         </TransformComponent>
                     </TransformWrapper>
                     <StyledPhotoDescription>

@@ -2,7 +2,7 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tsconfigPaths from "vite-tsconfig-paths";
-import styleX from "vite-plugin-stylex";
+import stylex from "@stylexjs/unplugin";
 
 export default defineConfig({
     server: {
@@ -17,7 +17,7 @@ export default defineConfig({
             jsxImportSource: "@emotion/react",
         }),
 
-        styleX(),
+        stylex.vite(),
         /*
         react({
             jsxImportSource: "@emotion/react",

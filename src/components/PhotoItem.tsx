@@ -7,10 +7,12 @@ interface Props {
     src?: string;
     onLoad?: ReactEventHandler<HTMLImageElement>;
     onClick?: ReactEventHandler<HTMLImageElement>;
+    /** Fill the parent and scale the image to fit both width and height */
+    fit?: boolean;
 }
 
-function PhotoItem({ src, onLoad, onClick }: Props) {
-    return src ? <img {...stylex.props(styles.root)} src={import.meta.env.BASE_URL + src.substring(1)} onLoad={onLoad} onClick={onClick} /> : <NoPhoto />;
+function PhotoItem({ src, onLoad, onClick, fit }: Props) {
+    return src ? <img {...stylex.props(styles.root, fit && styles.fit)} src={import.meta.env.BASE_URL + src.substring(1)} onLoad={onLoad} onClick={onClick} /> : <NoPhoto />;
     //return src ? <Image src={import.meta.env.BASE_URL + src.substring(1)} onLoad={onLoad} onClick={onClick} /> : <NoPhoto />;
 }
 
@@ -37,5 +39,10 @@ const styles = stylex.create({
         boxSizing: "border-box",
         maxWidth: "100%",
         height: "auto",
+    },
+    fit: {
+        width: "100%",
+        height: "100%",
+        objectFit: "contain",
     },
 });
