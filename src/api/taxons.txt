@@ -1965,7 +1965,7 @@
     {
         "artId": 814,
         "dyntaxaId": 100683,
-        "group": ["F", "Rör"],
+        "group": ["F", "Frö"],
         "name": "Nejliksäckmal",
         "latin": "Coleophora dianthi",
         "auctor": "Herrich-Schäffer, 1855",

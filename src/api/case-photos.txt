@@ -464,6 +464,27 @@
     },
     {
         "group": [
+            "Frö"
+        ],
+        "name": "Nejliksäckmal",
+        "latin": "Coleophora dianthi",
+        "slug": "coleophora_dianthi",
+        "image": "/img/case/coleophora_dianthi-§1-26-2939.jpg",
+        "date": "2026-07-22",
+        "site": "Aledal, Öl",
+        "stage": "case",
+        "plant": "Dianthus deltoides",
+        "wingspan": 0,
+        "unsure": false,
+        "specimen": 1,
+        "detYear": 2026,
+        "detBy": "Magnus Unger",
+        "detMethod": "foto",
+        "photographer": "Magnus Unger",
+        "bildId": "26-2939"
+    },
+    {
+        "group": [
             "Lapp"
         ],
         "name": "Blåbärsäckmal",
@@ -1521,6 +1542,27 @@
         "group": [
             "Frö"
         ],
+        "name": "Svartvit säckmal",
+        "latin": "Coleophora albella",
+        "slug": "coleophora_albella",
+        "image": "/img/case/coleophora_albella-§1-26-0827.jpg",
+        "date": "2026-07-15",
+        "site": "Bunge, Gtl",
+        "stage": "case",
+        "plant": "Silene nutans",
+        "wingspan": 0,
+        "unsure": false,
+        "specimen": 1,
+        "detYear": 2026,
+        "detBy": "Magnus Unger",
+        "detMethod": "foto",
+        "photographer": "Magnus Unger",
+        "bildId": "26-0827"
+    },
+    {
+        "group": [
+            "Frö"
+        ],
         "name": "Sötväpplingsäckmal ",
         "latin": "Coleophora trifolii",
         "slug": "coleophora_trifolii",
@@ -1690,10 +1732,31 @@
         "group": [
             "Blad"
         ],
-        "name": "Vitkantad almsäckmal",
-        "latin": "Coleophora badiipennella",
-        "slug": "coleophora_badiipennella",
-        "image": "/img/case/coleophora_badiipennella-§1-23-7167.jpg",
+        "name": "Ljuskantad hasselsäckmal",
+        "latin": "Coleophora avellanae",
+        "slug": "coleophora_avellanae",
+        "image": "/img/case/coleophora_avellanae-§2-24-6338.jpg",
+        "date": "2024-07-14",
+        "site": "Kalgatburg, Gtl",
+        "stage": "case",
+        "plant": "Corylus avellana",
+        "wingspan": 0,
+        "unsure": false,
+        "specimen": 2,
+        "detYear": 2024,
+        "detBy": "Magnus Unger",
+        "detMethod": "foto",
+        "photographer": "Magnus Unger",
+        "bildId": "24-6338"
+    },
+    {
+        "group": [
+            "Blad"
+        ],
+        "name": "Ljuskantad hasselsäckmal",
+        "latin": "Coleophora avellanae",
+        "slug": "coleophora_avellanae",
+        "image": "/img/case/coleophora_avellanae-§1-23-7167.jpg",
         "date": "2023-08-01",
         "site": "Nordkoster, Boh",
         "stage": "case",
@@ -1706,6 +1769,27 @@
         "detMethod": "foto",
         "photographer": "Magnus Unger",
         "bildId": "23-7167"
+    },
+    {
+        "group": [
+            "Blad"
+        ],
+        "name": "Vitkantad almsäckmal",
+        "latin": "Coleophora badiipennella",
+        "slug": "coleophora_badiipennella",
+        "image": "/img/case/coleophora_badiipennella-§1-24-8563.jpg",
+        "date": "2024-08-17",
+        "site": "Kalkstad, Öl",
+        "stage": "case",
+        "plant": "Ulmus",
+        "wingspan": 0,
+        "unsure": false,
+        "specimen": 1,
+        "detYear": 2024,
+        "detBy": "Magnus Unger",
+        "detMethod": "foto",
+        "photographer": "Magnus Unger",
+        "bildId": "24-8563"
     },
     {
         "group": [
