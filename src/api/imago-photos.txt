@@ -3848,6 +3848,28 @@
         "name": "Olivfärgad stjärnblomssäckmal",
         "latin": "Coleophora lithargyrinella",
         "slug": "coleophora_lithargyrinella",
+        "image": "/img/coleophora_lithargyrinella-§2-26-4168.jpg",
+        "date": "2026-07-11",
+        "hatchedDate": "2026-07-27",
+        "site": "Kullaberg, Sk",
+        "stage": "imago",
+        "wingspan": 0,
+        "unsure": false,
+        "specimen": 2,
+        "gender": "male",
+        "detYear": 2026,
+        "detBy": "Magnus Unger",
+        "detMethod": "kläckning",
+        "photographer": "Magnus Unger",
+        "bildId": "26-4168"
+    },    
+    {
+        "group": [
+            "B"
+        ],
+        "name": "Olivfärgad stjärnblomssäckmal",
+        "latin": "Coleophora lithargyrinella",
+        "slug": "coleophora_lithargyrinella",
         "image": "/img/coleophora_lithargyrinella-§1-23-5532.jpg",
         "date": "2023-05-21",
         "hatchedDate": "2023-06-20",
