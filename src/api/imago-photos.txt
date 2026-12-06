@@ -3255,26 +3255,6 @@
         "name": "Vit eksäckmal",
         "latin": "Coleophora kuehnella",
         "slug": "coleophora_kuehnella",
-        "image": "/img/coleophora_kuehnella-§2-11-8684.jpg",
-        "date": "2011-07-04",
-        "site": "Släp, Hl",
-        "stage": "imago",
-        "wingspan": 0,
-        "unsure": false,
-        "specimen": 2,
-        "detYear": 2012,
-        "detBy": "Jan Å. Jonasson",
-        "detMethod": "genprep",
-        "photographer": "Magnus Unger",
-        "bildId": "11-8684"
-    },
-    {
-        "group": [
-            "H"
-        ],
-        "name": "Vit eksäckmal",
-        "latin": "Coleophora kuehnella",
-        "slug": "coleophora_kuehnella",
         "image": "/img/coleophora_kuehnella-§1-10-8052.jpg",
         "date": "2010-07-03",
         "site": "Släp, Hl",
