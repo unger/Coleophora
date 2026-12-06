@@ -43,7 +43,7 @@ export default defineConfig([globalIgnores(["**/public", "**/dist", "**/.eslintr
 
         parserOptions: {
             project: ["./tsconfig.json", "./tsconfig.node.json"],
-            tsconfigRootDir: "D:\\Projects\\Coleophora",
+            tsconfigRootDir: import.meta.dirname,
         },
     },
 
