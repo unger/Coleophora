@@ -1260,7 +1260,49 @@
         "detMethod": "genprep",
         "photographer": "Magnus Unger",
         "bildId": "24-7571"
-    },    
+    },
+    {
+        "group": [
+            "D"
+        ],
+        "name": "Suddig tågsäckmal",
+        "latin": "Coleophora glaucicolella",
+        "slug": "coleophora_glaucicolella",
+        "image": "/img/coleophora_glaucicolella-§2-26-8977.jpg",
+        "date": "2026-06-30",
+        "site": "Välen, Vg",
+        "stage": "imago",
+        "wingspan": 0,
+        "unsure": false,
+        "specimen": 2,
+        "gender": "female",
+        "detYear": 2026,
+        "detBy": "Mårten Klinth",
+        "detMethod": "barcode",
+        "photographer": "Magnus Unger",
+        "bildId": "26-8977"
+    },
+    {
+        "group": [
+            "D"
+        ],
+        "name": "Suddig tågsäckmal",
+        "latin": "Coleophora glaucicolella",
+        "slug": "coleophora_glaucicolella",
+        "image": "/img/coleophora_glaucicolella-§1-26-1304.jpg",
+        "date": "2026-07-15",
+        "site": "Ireån, Gtl",
+        "stage": "imago",
+        "wingspan": 0,
+        "unsure": false,
+        "specimen": 1,
+        "gender": "male",
+        "detYear": 2026,
+        "detBy": "Mårten Klinth",
+        "detMethod": "barcode",
+        "photographer": "Magnus Unger",
+        "bildId": "26-1304"
+    },
     {
         "group": [
             "D"
@@ -1342,6 +1384,28 @@
         "detMethod": "genprep",
         "photographer": "Magnus Unger",
         "bildId": "10-6480"
+    },    
+    {
+        "group": [
+            "D",
+            "C"
+        ],
+        "name": "Vattenskräppesäckmal",
+        "latin": "Coleophora hydrolapathella",
+        "slug": "coleophora_hydrolapathella",
+        "image": "/img/coleophora_hydrolapathella-§4-26-7499.jpg",
+        "date": "2026-02-07",
+        "hatchedDate": "2026-04-22",
+        "site": "Fysingen, Upl",
+        "stage": "imago",
+        "wingspan": 0,
+        "unsure": false,
+        "specimen": 4,
+        "detYear": 2026,
+        "detBy": "Mårten Klinth",
+        "detMethod": "barcode",
+        "photographer": "Magnus Unger",
+        "bildId": "26-7499"
     },
     {
         "group": [

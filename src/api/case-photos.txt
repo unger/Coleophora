@@ -634,6 +634,48 @@
         "group": [
             "Lapp"
         ],
+        "name": "Blygrå säckmal",
+        "latin": "Coleophora plumbella",
+        "slug": "coleophora_plumbella",
+        "image": "/img/case/coleophora_plumbella-§1-26-6740.jpg",
+        "date": "2023-09-17",
+        "site": "Mittådalen, Hjd",
+        "stage": "case",
+        "plant": "Vaccinium uliginosum",
+        "wingspan": 0,
+        "unsure": false,
+        "specimen": 1,
+        "detYear": 2026,
+        "detBy": "Mårten Klinth",
+        "detMethod": "barcode",
+        "photographer": "Magnus Unger",
+        "bildId": "26-6740"
+    },
+    {
+        "group": [
+            "Lapp"
+        ],
+        "name": "Blygrå säckmal",
+        "latin": "Coleophora plumbella",
+        "slug": "coleophora_plumbella",
+        "image": "/img/case/coleophora_plumbella-§2-26-6732.jpg",
+        "date": "2023-09-17",
+        "site": "Mittådalen, Hjd",
+        "stage": "case",
+        "plant": "Vaccinium uliginosum",
+        "wingspan": 0,
+        "unsure": false,
+        "specimen": 2,
+        "detYear": 2026,
+        "detBy": "Mårten Klinth",
+        "detMethod": "barcode",
+        "photographer": "Magnus Unger",
+        "bildId": "26-6732"
+    },
+    {
+        "group": [
+            "Lapp"
+        ],
         "name": "Ljusbrun lingonsäckmal",
         "latin": "Coleophora vitisella",
         "slug": "coleophora_vitisella",
@@ -2762,14 +2804,14 @@
         "group": [
             "Rör"
         ],
-        "name": "Smalvingad mållesäckmal",
-        "latin": "Coleophora vestianella",
-        "slug": "coleophora_vestianella",
-        "image": "/img/case/coleophora_vestianella-§1-25-3189.jpg",
+        "name": "Blek mållsäckmal",
+        "latin": "Coleophora versurella",
+        "slug": "coleophora_versurella",
+        "image": "/img/case/coleophora_versurella-§1-25-2565.jpg",
         "date": "2025-09-13",
-        "site": "Ölands Norra Udde, Öl",
+        "site": "Höge Ås, Öl",
         "stage": "case",
-        "plant": "Atriplex glabriuscula",
+        "plant": "Chenopodium album",
         "wingspan": 0,
         "unsure": false,
         "specimen": 1,
@@ -2777,7 +2819,49 @@
         "detBy": "Mårten Klinth",
         "detMethod": "barcode",
         "photographer": "Magnus Unger",
-        "bildId": "25-3189"
+        "bildId": "25-2565"
+    },
+    {
+        "group": [
+            "Rör"
+        ],
+        "name": "Blek mållsäckmal",
+        "latin": "Coleophora versurella",
+        "slug": "coleophora_versurella",
+        "image": "/img/case/coleophora_versurella-§1-25-2818.jpg",
+        "date": "2025-09-13",
+        "site": "Höge Ås, Öl",
+        "stage": "case",
+        "plant": "Chenopodium album",
+        "wingspan": 0,
+        "unsure": false,
+        "specimen": 1,
+        "detYear": 2026,
+        "detBy": "Mårten Klinth",
+        "detMethod": "barcode",
+        "photographer": "Magnus Unger",
+        "bildId": "25-2818"
+    },
+    {
+        "group": [
+            "Rör"
+        ],
+        "name": "Smalvingad mållesäckmal",
+        "latin": "Coleophora vestianella",
+        "slug": "coleophora_vestianella",
+        "image": "/img/case/coleophora_vestianella-§1-25-3757.jpg",
+        "date": "2025-09-13",
+        "site": "Höge Ås, Öl",
+        "stage": "case",
+        "plant": "Chenopodium album",
+        "wingspan": 0,
+        "unsure": false,
+        "specimen": 1,
+        "detYear": 2026,
+        "detBy": "Mårten Klinth",
+        "detMethod": "barcode",
+        "photographer": "Magnus Unger",
+        "bildId": "25-3757"
     },
     {
         "group": [
@@ -2841,6 +2925,27 @@
         "detMethod": "barcode",
         "photographer": "Magnus Unger",
         "bildId": "25-3255"
+    },
+    {
+        "group": [
+            "Rör"
+        ],
+        "name": "Kustmållesäckmal",
+        "latin": "Coleophora atriplicis",
+        "slug": "coleophora_atriplicis",
+        "image": "/img/case/coleophora_atriplicis-§1-25-3189.jpg",
+        "date": "2025-09-13",
+        "site": "Ölands Norra Udde, Öl",
+        "stage": "case",
+        "plant": "Atriplex glabriuscula",
+        "wingspan": 0,
+        "unsure": false,
+        "specimen": 2,
+        "detYear": 2026,
+        "detBy": "Mårten Klinth",
+        "detMethod": "barcode",
+        "photographer": "Magnus Unger",
+        "bildId": "25-3189"
     },
     {
         "group": [
